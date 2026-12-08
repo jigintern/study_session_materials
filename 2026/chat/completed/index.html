@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>チャット</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+</head>
+
+<body>
+  <!-- ここから下に書いていきます -->
+  <div class="chat">
+    <h1 class="chat-title">チャット</h1>
+
+    <!-- メッセージの並び。JavaScript がここにメッセージを入れる -->
+    <div id="messages" class="messages"></div>
+
+    <!-- 名前と本文の入力欄と、送信ボタン -->
+    <div class="form">
+      <input id="name-input" class="name-input" placeholder="名前">
+      <input id="text-input" class="text-input" placeholder="メッセージを入力">
+      <button id="send-btn" class="send-btn">送信</button>
+    </div>
+  </div>
+
+  <!-- メッセージ 1 件分の見本。画面には出ず、JavaScript がコピーして使う -->
+  <template id="message-template">
+    <div class="message">
+      <div class="name"></div>
+      <div class="text"></div>
+    </div>
+  </template>
+</body>
+
+</html>
