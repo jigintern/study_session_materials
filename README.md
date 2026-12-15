@@ -10,6 +10,9 @@
 
 ### 2026年作成
 
+* [チャットをつくろう](./2026/chat/README.md)
+  * メッセージを送り合えるチャットアプリを作りながら、HTML の部品づくりから `fetch` によるサーバーとのやりとりまでを学ぶハンズオンです
+  * [スライド](https://jigintern.github.io/study_session_materials/chat-2026/slide.html)
 * [ミニX をつくろう](./2026/mini-x/README.md)
   * X 風のタイムラインアプリを作りながら、HTML の部品づくりからサーバーとのやりとりまでを学ぶ 2 日間のハンズオンです
   * [スライド](https://jigintern.github.io/study_session_materials/mini-x-2026/slide.html)
