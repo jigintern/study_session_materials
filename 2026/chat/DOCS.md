@@ -107,7 +107,7 @@ Google Chrome と VS Code と Bun がすでに入っている人は、準備 1 �
 - `chat` フォルダが見つからない：zip は「ダウンロード」フォルダにあります。zip のまま開かず、展開してから開きます
 - `bun: command not found`（Windows は「bun という名前は認識されません」）：ターミナルを開き直します。直らなければ VS Code を、それでも直らなければ PC を再起動して、`bun --version` を試します。最後の手段は、Bun の入れ直しです
 - Windows で `bun run index.html` が失敗する：`chat` フォルダを、OneDrive や日本語の名前のフォルダの外（`C:\` の直下など）に移し、VS Code で開き直します
-- 画面を覆う枠か Console に、`Failed to fetch` か、`Unexpected end of JSON input` のような `JSON` を含むエラーが出る：`API` が指定の URL と 1 文字ずつ同じか、`http://` から書いているかを確かめます
+- 画面を覆う枠か Console に、`Failed to fetch` か、`Unexpected end of JSON input` のような `JSON` を含むエラーが出る：`API` が指定の URL と 1 文字ずつ同じか、`https://` から書いているかを確かめます
 - 画面を覆う枠か Console に `この room は開かれていません` と出る：`ROOM` が指定の ROOM と 1 文字ずつ同じか確かめます
 - ターミナルに `error: File not found "index.html"` と出る：`index.html` のあるフォルダでコマンドを打ったか確かめます
 - Bun がどうしても入らない：次の StackBlitz を使います
@@ -566,7 +566,7 @@ Network タブを開いて再読み込みし、`messages` の行の **Status** �
 - Status が `401` か `403`：講師に声をかけてください
 - Status が `404`：Response に `GET /message はありません` のように、誤ったパスが出ます。`'/messages'` のつづりを確かめます
 - `messages` の行が 2 つある：1 つ目の `OPTIONS`（Type が `preflight`）は、ブラウザが送ってよいかを先に確かめているものです。問題ありません
-- 「BUILD FAILED」の枠に `"await" can only be used inside an "async" function` と出る：`showMessages` の頭の `async` が抜けています
+- 「BUILD FAILED」（Bun が古いと「1 Build Error」）の枠に `"await" can only be used inside an "async" function` と出る：`showMessages` の頭の `async` が抜けています
 - `messages is not iterable` と出る：`res.json()` の前の `await` が抜けているか、Status が `200` ではありません。Status が違うときは、Response に理由が出ます
 - `res.json is not a function` と出る：`fetch` の前の `await` が抜けています
 - `Cannot read properties of null` か `Cannot set properties of null` と出る：`getElementById` の `id` が、`index.html` と同じか確かめます
@@ -1269,7 +1269,7 @@ async function showMessages() {
 
 画面にエラーの枠が出たら、枠の見出しで読み方が変わります。直して保存すると、枠は消えます。
 
-- **BUILD FAILED**：構文の誤りです。枠に `script.js` の行番号が出るので、その行のあたりを直します。括弧 `( ) { } [ ]` やクォート `'` の閉じ忘れが多いです
+- **BUILD FAILED**（Bun が古いと **Build Error**）：構文の誤りです。枠に `script.js` の行番号が出るので、その行のあたりを直します。括弧 `( ) { } [ ]` やクォート `'` の閉じ忘れが多いです
 - **Runtime Error**：動かしている途中のエラーです。枠の行番号（`index-….js:37` のようなもの）は Bun がまとめ直したファイルのもので、`script.js` の行とは合いません。エラーの文言（`messages is not iterable` など）と、`at showMessages` のような関数の名前を手がかりにします
 
 枠が出ないときは、開発者ツールの **Console** の赤い字を、同じように手がかりにします。
