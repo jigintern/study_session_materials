@@ -1,0 +1,10 @@
+{
+  "name": "chat",
+  "private": true,
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^7"
+  }
+}
