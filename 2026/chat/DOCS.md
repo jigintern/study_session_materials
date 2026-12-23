@@ -70,7 +70,11 @@ Bun は JavaScript ランタイムで、この教材では書いたページを�
   ```
 
   `API` はサーバーの URL、`ROOM` はルームの名前です。同じ ROOM の人どうしで、メッセージが見えます。
-- [ ] VS Code の「ターミナル」→「新しいターミナル」で、次を実行する
+- [ ] VS Code の「ターミナル」→「新しいターミナル」で、ターミナルを開く
+
+  Windows の人は、最後の行が `PS` で始まっているか確かめます。
+  違うときは、ターミナルの右上にある「+」の隣の「∨」を押し、「PowerShell」を選びます。
+- [ ] 開いたターミナルで、次を実行する
 
   ```bash
   bun run index.html
@@ -92,7 +96,8 @@ Bun は JavaScript ランタイムで、この教材では書いたページを�
 ### 詰まったとき
 
 - `chat` フォルダが見つからない：zip は「ダウンロード」フォルダにあります。zip のまま開かず、展開してから開きます
-- `bun: command not found`（Windows は「bun という名前は認識されません」）：事前準備の手順の [詰まったとき](./SETUP.md#詰まったとき) を見ます
+- `bun: command not found`（Windows は「bun という名前は認識されません」）：事前準備の手順の [詰まったとき](./SETUP.md#詰まったとき) を上から順に試します
+- VS Code のターミナルでは `bun` が動かず、VS Code の外の「ターミナル」アプリを使う：`bun run index.html` を実行する前に、`cd` と半角スペースを入力してから、`chat` フォルダをターミナルの画面にドラッグし、Enter を押します
 - Windows で `bun run index.html` が失敗する：`chat` フォルダを、OneDrive や日本語の名前のフォルダの外（`C:\` の直下など）に移し、VS Code で開き直します
 - 画面を覆う枠か Console に、`Failed to fetch` か、`Unexpected end of JSON input` のような `JSON` を含むエラーが出る：`API` が指定の URL と 1 文字ずつ同じか、`https://` から書いているかを確かめます
 - 画面を覆う枠か Console に `この room は開かれていません` と出る：`ROOM` が指定の ROOM と 1 文字ずつ同じか確かめます
