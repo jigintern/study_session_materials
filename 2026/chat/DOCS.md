@@ -92,7 +92,7 @@ Bun は JavaScript ランタイムで、この教材では書いたページを�
 ### 詰まったとき
 
 - `chat` フォルダが見つからない：zip は「ダウンロード」フォルダにあります。zip のまま開かず、展開してから開きます
-- `bun: command not found`（Windows は「bun という名前は認識されません」）：ターミナルを開き直します。直らなければ VS Code を、それでも直らなければ PC を再起動して、`bun --version` を試します。最後の手段は、Bun の入れ直しです
+- `bun: command not found`（Windows は「bun という名前は認識されません」）：事前準備の手順の [詰まったとき](./SETUP.md#詰まったとき) を見ます
 - Windows で `bun run index.html` が失敗する：`chat` フォルダを、OneDrive や日本語の名前のフォルダの外（`C:\` の直下など）に移し、VS Code で開き直します
 - 画面を覆う枠か Console に、`Failed to fetch` か、`Unexpected end of JSON input` のような `JSON` を含むエラーが出る：`API` が指定の URL と 1 文字ずつ同じか、`https://` から書いているかを確かめます
 - 画面を覆う枠か Console に `この room は開かれていません` と出る：`ROOM` が指定の ROOM と 1 文字ずつ同じか確かめます
