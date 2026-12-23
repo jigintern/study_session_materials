@@ -53,24 +53,11 @@ Google Chrome と VS Code と Bun がすでに入っている人は、準備 1 �
 
   **Windows**：OneDrive の中（デスクトップや「ドキュメント」が同期されていることがあります）に置くと、`bun run` が失敗することがあります。`C:\Users\（ユーザー名）\` の直下など、OneDrive の外に置いてください。
 
-#### 準備 2. VS Code と Bun を入れる
+#### 準備 2. Chrome と VS Code と Bun を入れる
 
-- [ ] [Google Chrome](https://www.google.com/chrome/) と [VS Code](https://code.visualstudio.com/) を入れる（入っていれば不要）
-- [ ] ターミナルを開いて Bun を入れる。**Bun** は JavaScript ランタイムで、この教材では書いたページを配る **開発サーバー** として使います（[公式ドキュメント](https://bun.com/docs)）
+- [ ] [事前準備の手順](./SETUP.md) を見て、Google Chrome と VS Code と Bun を入れる。最後の「準備ができたか確かめる」まで進める
 
-  Mac は `Cmd + Space` で「ターミナル」を開き、次を実行します。
-
-  ```bash
-  curl -fsSL https://bun.com/install | bash
-  ```
-
-  Windows は、スタートボタンを右クリックして「ターミナル」（「ターミナル（管理者）」ではない方）を開き、次を実行します。
-
-  ```powershell
-  powershell -c "irm bun.sh/install.ps1|iex"
-  ```
-
-- [ ] ターミナルを閉じて開き直し、`bun --version` で `1.4.3` のような数字が出ることを確かめる。開き直さないと Bun が見つかりません
+Bun は JavaScript ランタイムで、この教材では書いたページを配る開発サーバーとして使います（[公式ドキュメント](https://bun.com/docs)）。
 
 #### 準備 3. テンプレートを開く
 
