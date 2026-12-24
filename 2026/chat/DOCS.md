@@ -53,24 +53,11 @@ Google Chrome と VS Code と Bun がすでに入っている人は、準備 1 �
 
   **Windows**：OneDrive の中（デスクトップや「ドキュメント」が同期されていることがあります）に置くと、`bun run` が失敗することがあります。`C:\Users\（ユーザー名）\` の直下など、OneDrive の外に置いてください。
 
-#### 準備 2. VS Code と Bun を入れる
+#### 準備 2. Chrome と VS Code と Bun を入れる
 
-- [ ] [Google Chrome](https://www.google.com/chrome/) と [VS Code](https://code.visualstudio.com/) を入れる（入っていれば不要）
-- [ ] ターミナルを開いて Bun を入れる。**Bun** は JavaScript ランタイムで、この教材では書いたページを配る **開発サーバー** として使います（[公式ドキュメント](https://bun.com/docs)）
+- [ ] [事前準備の手順](./SETUP.md) を見て、Google Chrome と VS Code と Bun を入れる。最後の「準備ができたか確かめる」まで進める
 
-  Mac は `Cmd + Space` で「ターミナル」を開き、次を実行します。
-
-  ```bash
-  curl -fsSL https://bun.com/install | bash
-  ```
-
-  Windows は、スタートボタンを右クリックして「ターミナル」（「ターミナル（管理者）」ではない方）を開き、次を実行します。
-
-  ```powershell
-  powershell -c "irm bun.sh/install.ps1|iex"
-  ```
-
-- [ ] ターミナルを閉じて開き直し、`bun --version` で `1.4.3` のような数字が出ることを確かめる。開き直さないと Bun が見つかりません
+Bun は JavaScript ランタイムで、この教材では書いたページを配る開発サーバーとして使います（[公式ドキュメント](https://bun.com/docs)）。
 
 #### 準備 3. テンプレートを開く
 
@@ -83,7 +70,11 @@ Google Chrome と VS Code と Bun がすでに入っている人は、準備 1 �
   ```
 
   `API` はサーバーの URL、`ROOM` はルームの名前です。同じ ROOM の人どうしで、メッセージが見えます。
-- [ ] VS Code の「ターミナル」→「新しいターミナル」で、次を実行する
+- [ ] VS Code の「ターミナル」→「新しいターミナル」で、ターミナルを開く
+
+  Windows の人は、最後の行が `PS` で始まっているか確かめます。
+  違うときは、ターミナルの右上にある「+」の隣の「∨」を押し、「PowerShell」を選びます。
+- [ ] 開いたターミナルで、次を実行する
 
   ```bash
   bun run index.html
@@ -105,7 +96,8 @@ Google Chrome と VS Code と Bun がすでに入っている人は、準備 1 �
 ### 詰まったとき
 
 - `chat` フォルダが見つからない：zip は「ダウンロード」フォルダにあります。zip のまま開かず、展開してから開きます
-- `bun: command not found`（Windows は「bun という名前は認識されません」）：ターミナルを開き直します。直らなければ VS Code を、それでも直らなければ PC を再起動して、`bun --version` を試します。最後の手段は、Bun の入れ直しです
+- `bun: command not found`（Windows は「bun という名前は認識されません」）：事前準備の手順の [詰まったとき](./SETUP.md#詰まったとき) を上から順に試します
+- VS Code のターミナルでは `bun` が動かず、VS Code の外の「ターミナル」アプリを使う：`bun run index.html` を実行する前に、`cd` と半角スペースを入力してから、`chat` フォルダをターミナルの画面にドラッグし、Enter を押します
 - Windows で `bun run index.html` が失敗する：`chat` フォルダを、OneDrive や日本語の名前のフォルダの外（`C:\` の直下など）に移し、VS Code で開き直します
 - 画面を覆う枠か Console に、`Failed to fetch` か、`Unexpected end of JSON input` のような `JSON` を含むエラーが出る：`API` が指定の URL と 1 文字ずつ同じか、`https://` から書いているかを確かめます
 - 画面を覆う枠か Console に `この room は開かれていません` と出る：`ROOM` が指定の ROOM と 1 文字ずつ同じか確かめます

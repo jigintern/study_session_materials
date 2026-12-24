@@ -13,7 +13,7 @@ JavaScript でチャットアプリを作ります。
 
 ## 準備
 
-次の 3 つを使います。入れ方は手元資料の「準備」にあります。
+次の 3 つを使います。当日までに、[事前準備の手順](./SETUP.md) を見て入れてください。
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Bun](https://bun.com/)
